@@ -2,7 +2,8 @@
 
 ## Bubble Sort
 
-`def bubble_sort(array):
+```
+def bubble_sort(array):
     n = len(array)
 
     for i in range(n):
@@ -31,11 +32,12 @@
         if already_sorted:
             break
 
-    return array`
+    return array
+```
 
 ## Insertion Sort
 
-`
+```
 def insertion_sort(array):
     # Loop from the second element of the array until
     # the last element
@@ -65,14 +67,15 @@ def insertion_sort(array):
         array[j + 1] = key_item
 
     return array
-`
+```
 
 ## Merge Sort
 
 1. A function that recursively splits the input in half
 2. A function that merges both halves, producing a sorted array
 
-`def merge(left, right):
+```
+def merge(left, right):
     # If the first array is empty, then nothing needs
     # to be merged, and you can return the second array as the result
     if len(left) == 0:
@@ -110,4 +113,5 @@ def insertion_sort(array):
             result += right[index_right:]
             break
 
-    return result`
+    return result
+```
